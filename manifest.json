@@ -1,0 +1,18 @@
+{
+  "name": "Painel Ovos",
+  "short_name": "Painel Ovos",
+  "description": "Gestão da Distribuidora de Ovos + Brinde 3D",
+  "start_url": "./painel-ovos.html",
+  "display": "standalone",
+  "background_color": "#0f0e0c",
+  "theme_color": "#e8a020",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
